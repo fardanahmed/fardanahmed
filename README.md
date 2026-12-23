@@ -13,7 +13,7 @@ I build web platforms and backends for small teams: a Webflow migration practice
 
 **Time-Off microservice** (public: `time-off-service`) - NestJS 11 + TypeORM leave-request service that stays in sync with an external HR system: request state machine, defensive error state when the upstream is down, nightly sync job, audit log, 16 end-to-end and 7 unit tests, written technical requirements document.
 
-**PBAC** (public: `pbac`) - Django policy-based access control with an expense approval workflow (approve, reject, cancel).
+**PBAC** (public: `pbac`) - a small Django app where only people with the right permission can approve or reject an expense.
 
 ### Stack
 TypeScript, JavaScript, Python, SQL · Node.js, Express 5, NestJS, Django · React 19, Next.js 16, Astro 6, Tailwind 4 · PostgreSQL, Prisma, MongoDB, TypeORM · Docker, GitHub Actions, Vercel, Railway, Neon, Cloudflare Workers/R2, Azure (VMs, Key Vault, Document Intelligence) · Jest, Vitest, Supertest, Playwright · Webflow (Designer, CMS, Data API), GA4/GTM · Claude Code, MCP
