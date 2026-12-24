@@ -1,8 +1,8 @@
 ## Fardan Ahmed Khan
 
-**I build the step where a person checks the machine.**
+**I turn paperwork into web apps.**
 
-Full-stack software engineer. TypeScript, Node.js, React and Next.js. BSc Computer Science, 2026. Lahore, Pakistan, open to remote work and relocation.
+Full-stack software engineer. Order forms, expense claims, leave requests, monthly reports: I build the app behind them, from the database to the page, with React, Next.js and Node.js. BSc Computer Science, 2026. Lahore, Pakistan, open to remote work and relocation.
 
 For a business with paper forms that somebody types in: [From paper form to checked data](https://fardanahmed.github.io/paper-forms-to-data/). How it works, what the software gets wrong and what it costs to run.
 
@@ -10,28 +10,24 @@ For a business with paper forms that somebody types in: [From paper form to chec
 
 Each one has a demo you can press on [fardanahmed.github.io](https://fardanahmed.github.io/).
 
-**[Clinical-lab portal](https://fardanahmed.github.io/projects/clinical-lab-portal/)**, for Averywell. The code is private. Paper order forms become patient records.
+**[Clinical-lab portal](https://fardanahmed.github.io/projects/clinical-lab-portal/)**, for Averywell. The code is private. Handwritten order forms become patient records.
 
-- **Machine:** Azure Document Intelligence reads the handwritten form.
-- **Person:** staff check each field beside the scan before the record is saved.
+- Azure Document Intelligence reads the form, and staff check every field beside the scan before it is saved.
 - 26 automated tests. Next.js, Express, PostgreSQL.
 
-**[Four Eyes](https://github.com/fardanahmed/four-eyes)**. Expense approvals where nobody can approve their own claim, the boss included.
+**[Four Eyes](https://github.com/fardanahmed/four-eyes)**. Expense claims with approval. Nobody can approve their own claim, the boss included.
 
-- **Machine:** refuses a decision on your own claim, and a payment by whoever approved it.
-- **Person:** one sends it in, a second approves, a third pays. Every step is on record.
+- One person sends it in, a second approves it, a third pays it. Every step is on record.
 - 30 tests. Django. [Try it](https://fardanahmed.github.io/four-eyes/).
 
-**[Spent Once](https://github.com/fardanahmed/spent-once)**. Leave days that are never booked twice, even when the HR system hangs up halfway.
+**[Spent Once](https://github.com/fardanahmed/spent-once)**. Leave requests for staff. The days are never booked twice, even when the HR system hangs up halfway.
 
-- **Machine:** holds the days and asks the HR system again with the same reference.
-- **Person:** can press send ten times. It is still one booking.
+- When no answer comes, it holds the days and asks again with the same reference. Press send ten times and it is still one booking.
 - 41 tests over real HTTP. NestJS. [Try it](https://fardanahmed.github.io/spent-once/).
 
 **[Client-reporting engine](https://fardanahmed.github.io/projects/client-reporting-engine/)**, for a hospitality marketing agency in the USA. The code is private. One monthly report per hotel.
 
-- **Machine:** joins hotel revenue with six marketing sources.
-- **Person:** reads why a figure is missing. It is never printed as zero.
+- It joins hotel revenue with six marketing sources. A missing figure is never printed as zero, the report says why it is missing.
 - 41 tests, including full reports compared with known-good numbers. TypeScript, Next.js.
 
 ### Something I measured
