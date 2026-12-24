@@ -1,22 +1,24 @@
 ## Fardan Ahmed Khan
 
-Full-stack developer (TypeScript, Node.js, React/Next.js, Python). BSc Computer Science, University of the People, 2026.
-I build web platforms and backends for small teams: a Webflow migration practice and a client-reporting engine for a US hospitality marketing agency, a clinical-lab OCR portal, and my own SaaS site and API. I run my work with AI agent tooling (Claude Code, MCP servers) and write the runbooks that make it repeatable.
+I build web software, then I try to break it. TypeScript, Node.js, React and Next.js. BSc Computer Science, 2026. Based in Lahore, Pakistan, open to remote work and relocation.
 
-### Current work
-**Contract web developer, a hospitality marketing agency (USA), since Sep 2026.** WordPress-to-Webflow migrations to a written standard (two hotel sites live in October 2026), GTM/GA4 tracking cut-overs that keep analytics history intact, and a monthly client-reporting engine (TypeScript CLI + Next.js 16 dashboard, 41 automated tests). Client repos are private.
+### Code you can read
 
-### Projects
-**NexusHQ** (public: `nexushq`, `nexushq-backend`) - SaaS marketing site and API. Astro 6 + React 19 + Tailwind 4 on Vercel with CI (typecheck, lint, build, Playwright e2e); Express 5 + Mongoose API with JWT auth, zod validation, rate limiting, vitest + supertest tests. Own product, in progress.
+**[NexusHQ](https://github.com/fardanahmed/nexushq)** and its [API](https://github.com/fardanahmed/nexushq-backend). My own product: booking pages for tutors who are paid by bank transfer. A test sends six bookings for the same time at once. One gets it, five are refused. Live at [nexushq.tech](https://www.nexushq.tech/).
 
-**Averywell (Virtual Internships programme)** (private; joined through an internship programme in Feb 2026, part-time since) - a clinical-lab portal that digitises handwritten doctor's order forms with Azure Document Intelligence OCR and shows the scan beside the extracted fields with confidence scores for human review. Next.js 16 + Express 5 + Prisma + PostgreSQL, files on Cloudflare R2, on staging at Vercel + Railway + Neon, GitHub Actions CI. Designed with HIPAA requirements in mind.
+**[Time-off service](https://github.com/fardanahmed/time-off-service)**. Leave requests checked against an HR system. When that system is down, nothing gets approved. NestJS, 23 tests, design document first.
 
-**Time-Off microservice** (public: `time-off-service`) - NestJS 11 + TypeORM leave-request service that stays in sync with an external HR system: request state machine, defensive error state when the upstream is down, nightly sync job, audit log, 16 end-to-end and 7 unit tests, written technical requirements document.
+**[Recite Right](https://github.com/fardanahmed/recite-right)**. A quiz feature I added to an open-source starter. Gemini writes the questions, and the code drops any that are malformed.
 
-**PBAC** (public: `pbac`) - a small Django app where only people with the right permission can approve or reject an expense.
+**[PBAC](https://github.com/fardanahmed/pbac)**. A small Django app where only people with the right permission can approve or reject an expense.
 
-### Stack
-TypeScript, JavaScript, Python, SQL · Node.js, Express 5, NestJS, Django · React 19, Next.js 16, Astro 6, Tailwind 4 · PostgreSQL, Prisma, MongoDB, TypeORM · Docker, GitHub Actions, Vercel, Railway, Neon, Cloudflare Workers/R2, Azure (VMs, Key Vault, Document Intelligence) · Jest, Vitest, Supertest, Playwright · Webflow (Designer, CMS, Data API), GA4/GTM · Claude Code, MCP
+### Work you can't see (private)
+
+- **Clinical-lab portal, Averywell.** Reads handwritten order forms with OCR and shows each scan beside the fields, so a person checks every record. I'm the only developer, part-time. Next.js, Express, PostgreSQL.
+- **Reporting engine, a US marketing agency.** Combines hotel revenue with six marketing sources into one monthly report per client, and says why a number is missing. 41 tests.
+
+I use Claude Code every day and put tests around what it writes.
 
 ### Contact
-fardanijaz@gmail.com · linkedin.com/in/fardan-ahmed
+
+[fardanahmed.github.io](https://fardanahmed.github.io/) · fardanijaz@gmail.com · [LinkedIn](https://linkedin.com/in/fardan-ahmed)
