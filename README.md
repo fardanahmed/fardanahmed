@@ -8,10 +8,9 @@ I build web software, then I try to break it. TypeScript, Node.js, React and Nex
 
 **[Four Eyes](https://github.com/fardanahmed/four-eyes)**. Expense approvals where nobody can approve their own claim, the owner included. A third person pays it, and every step is on record. Django, 24 tests.
 
-**[Time-off service](https://github.com/fardanahmed/time-off-service)**. Leave requests checked against an HR system. When that system is down, nothing gets approved. NestJS, 23 tests, design document first.
+**[Spent Once](https://github.com/fardanahmed/spent-once)**. Leave requests that are never booked twice, even when the HR system hangs up before it answers. It comes with a page where you can cut the line and watch. NestJS, 36 tests.
 
 **[Recite Right](https://github.com/fardanahmed/recite-right)**. A quiz feature I added to an open-source starter. Gemini writes the questions, and the code drops any that are malformed.
-
 
 ### Work you can't see (private)
 
