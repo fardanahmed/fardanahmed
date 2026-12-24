@@ -6,11 +6,12 @@ I build web software, then I try to break it. TypeScript, Node.js, React and Nex
 
 **[NexusHQ](https://github.com/fardanahmed/nexushq)** and its [API](https://github.com/fardanahmed/nexushq-backend). My own product: booking pages for tutors who are paid by bank transfer. A test sends six bookings for the same time at once. One gets it, five are refused. Live at [nexushq.tech](https://www.nexushq.tech/).
 
+**[Four Eyes](https://github.com/fardanahmed/four-eyes)**. Expense approvals where nobody can approve their own claim, the owner included. A third person pays it, and every step is on record. Django, 24 tests.
+
 **[Time-off service](https://github.com/fardanahmed/time-off-service)**. Leave requests checked against an HR system. When that system is down, nothing gets approved. NestJS, 23 tests, design document first.
 
 **[Recite Right](https://github.com/fardanahmed/recite-right)**. A quiz feature I added to an open-source starter. Gemini writes the questions, and the code drops any that are malformed.
 
-**[PBAC](https://github.com/fardanahmed/pbac)**. A small Django app where only people with the right permission can approve or reject an expense.
 
 ### Work you can't see (private)
 
