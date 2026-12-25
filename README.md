@@ -9,6 +9,7 @@ Full-stack software engineer in Lahore, Pakistan. React, Next.js, Node.js. BSc C
 - **[Four Eyes](https://fardanahmed.github.io/four-eyes/)**. Expense claims. Nobody can approve their own, the boss included. Django, 30 tests. [Code](https://github.com/fardanahmed/four-eyes)
 - **[Spent Once](https://fardanahmed.github.io/spent-once/)**. Leave requests. No day is booked twice, even when the HR system hangs up halfway. NestJS, 41 tests. [Code](https://github.com/fardanahmed/spent-once)
 - **[One Column](https://fardanahmed.github.io/one-column/)**. Shows the order in which software reads your resume, and what it gets wrong. JavaScript, 40 tests. [Code](https://github.com/fardanahmed/one-column)
+- **[Review Desk](https://fardanahmed.github.io/review-desk/)**. Software reads a form, and you check only the fields it wasn't sure about. React, more than 80 tests. [Code](https://github.com/fardanahmed/review-desk)
 - **[NexusHQ](https://www.nexushq.tech/try/)**. Booking pages for tutors who are paid by bank transfer. A test sends six bookings for the same time at once, and one gets it. [Site code](https://github.com/fardanahmed/nexushq), [API code](https://github.com/fardanahmed/nexushq-backend)
 
 ### Work for others, code is private
