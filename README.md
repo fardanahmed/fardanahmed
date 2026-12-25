@@ -1,6 +1,6 @@
 ## Fardan Ahmed Khan
 
-**I turn paperwork into web apps.**
+[![I turn paperwork into web apps. An expense claim written by hand, and the same claim in the app, waiting for approval.](paper-to-app.png)](https://fardanahmed.github.io/)
 
 Full-stack software engineer in Lahore, Pakistan. React, Next.js, Node.js. BSc Computer Science, 2026. Open to remote work and relocation.
 
