@@ -6,6 +6,7 @@ I work with React, Next.js and Node.js. BSc Computer Science, 2026. Open to remo
 
 ### Try these, no sign-up
 
+- **[Stack to Sheet](https://fardanahmed.github.io/stack-to-sheet/)**. Drop your filled PDF forms and get one spreadsheet. It asks where a value has two meanings. React, more than 40 tests. [Code](https://github.com/fardanahmed/stack-to-sheet)
 - **[Four Eyes](https://fardanahmed.github.io/four-eyes/)**. Expense claims. Nobody can approve their own, the boss included. Django, more than 30 tests. [Code](https://github.com/fardanahmed/four-eyes)
 - **[Spent Once](https://fardanahmed.github.io/spent-once/)**. Leave requests. No day is booked twice, even when the HR system hangs up halfway. NestJS, more than 50 tests. [Code](https://github.com/fardanahmed/spent-once)
 - **[One Column](https://fardanahmed.github.io/one-column/)**. Shows the order in which software reads your resume, and what it gets wrong. JavaScript, more than 40 tests. [Code](https://github.com/fardanahmed/one-column)
