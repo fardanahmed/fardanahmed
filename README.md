@@ -23,7 +23,7 @@ I work with React, Next.js and Node.js. BSc Computer Science, 2026. Open to remo
 - **[tesseract-confidence](https://github.com/fardanahmed/tesseract-confidence)**. When a text reader says it is 95 % sure, how often is it right? 12,800 words.
 - **[pdf-form-fields](https://github.com/fardanahmed/pdf-form-fields)**. Seven ways to read a filled-in PDF form. Two got every field.
 - **[day-or-month](https://github.com/fardanahmed/day-or-month)**. 17 programs read every day of a year. Ten got 132 days wrong and gave no error.
-- **[comma-or-point](https://github.com/fardanahmed/comma-or-point)**. Is 1.234 a little more than one, or more than a thousand? 28 programs, 1,000 amounts.
+- **[comma-or-point](https://github.com/fardanahmed/comma-or-point)**. Is 1.234 a little more than one, or more than a thousand? 36 ways to read a number, 1,000 amounts.
 
 I use Claude Code every day and put tests around what it writes.
 
