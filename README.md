@@ -22,6 +22,7 @@ I work with React, Next.js and Node.js. BSc Computer Science, 2026. Open to remo
 
 - **[no-double-booking](https://github.com/fardanahmed/no-double-booking)**. Ten people want one room at the same moment. Nine ways to save the booking in PostgreSQL, eight in SurrealDB. Four and five of them let two people in.
 - **[rules-or-model](https://github.com/fardanahmed/rules-or-model)**. The total of 100 receipts: a language model got 92, 35 lines of plain rules got 82. The model takes 12 seconds for each.
+- **[chrome-or-obscura](https://github.com/fardanahmed/chrome-or-obscura)**. Can a new browser for AI agents replace Chrome in my tests? On my portfolio 72 of 89 pass, with about a third of the memory. Most tests of my file tools stop.
 - **[tesseract-confidence](https://github.com/fardanahmed/tesseract-confidence)**. When a text reader says it is 95 % sure, how often is it right? 12,800 words.
 - **[pdf-form-fields](https://github.com/fardanahmed/pdf-form-fields)**. Seven ways to read a filled-in PDF form. Two got every field.
 - **[day-or-month](https://github.com/fardanahmed/day-or-month)**. 17 programs read every day of a year. Ten got 132 days wrong and gave no error.
